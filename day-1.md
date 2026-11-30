@@ -1,3 +1,6 @@
+```html
+<img src="https://octodex.github.com/images/cloud.jpg" alt="Cloudy morning" width="200" align="right" />
+```
 # Daily Learning
 ## Morning Planning
 ## Review
